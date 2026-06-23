@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MAIA Digital — Trust, Measured. | LinkedIn Analytics for Agencies &amp; B2B Teams</title>
+<meta name="description" content="MAIA turns your LinkedIn presence into intelligence: company-page insights, employee-advocacy tracking, and white-label paid-ads recaps. Built by Israel's only LinkedIn-Certified agency. Start free — no credit card." />
+<meta name="robots" content="noindex" />
+<!-- Open Graph -->
+<meta property="og:title" content="MAIA — Trust, Measured." />
+<meta property="og:description" content="You earned the trust. Now see the numbers. White-label LinkedIn analytics for agencies and B2B teams." />
+<meta property="og:type" content="website" />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          sans: ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', 'sans-serif'],
+        },
+        colors: {
+          ink:    '#070d1c',
+          panel:  '#0c1530',
+          panel2: '#111d3f',
+          stroke: '#1e2b50',
+          maia:   { 400: '#3d8bff', 500: '#1f6fff', 600: '#0a5bef', 700: '#0847c0' },
+          sky:    '#5ec8ff',
+          mint:   '#39e0a8',
+          haze:   '#9fb2d8',
+        },
+        boxShadow: {
+          glow: '0 0 0 1px rgba(31,111,255,.35), 0 20px 60px -20px rgba(31,111,255,.45)',
+          card: '0 1px 0 0 rgba(255,255,255,.04) inset, 0 24px 60px -30px rgba(0,0,0,.8)',
+        },
+      },
+    },
+  };
+</script>
+<style>
+  html { background: #070d1c; }
+  body { font-feature-settings: "cv11", "ss01"; -webkit-font-smoothing: antialiased; }
+  .grad-text { background: linear-gradient(92deg,#fff 0%,#bcd4ff 60%,#5ec8ff 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .dotgrid {
+    background-image: radial-gradient(rgba(94,200,255,.10) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+  .hero-aura {
+    background:
+      radial-gradient(60% 50% at 50% 0%, rgba(31,111,255,.28), transparent 70%),
+      radial-gradient(40% 40% at 85% 10%, rgba(57,224,168,.10), transparent 70%);
+  }
+  /* CSS bar-chart animation */
+  @keyframes growBar { from { transform: scaleY(.05); } to { transform: scaleY(1); } }
+  .bar { transform-origin: bottom; animation: growBar .9s cubic-bezier(.2,.7,.2,1) both; }
+  @keyframes dash { to { stroke-dashoffset: 0; } }
+  .spark { stroke-dasharray: 600; stroke-dashoffset: 600; animation: dash 1.8s ease-out forwards; }
+  @keyframes pulseRing { 0%,100% { box-shadow: 0 0 0 0 rgba(57,224,168,.45);} 50%{ box-shadow: 0 0 0 8px rgba(57,224,168,0);} }
+  .pulse { animation: pulseRing 2.4s ease-out infinite; }
+  details[open] .faq-plus { transform: rotate(45deg); }
+  .faq-plus { transition: transform .2s ease; }
+  details > summary { list-style: none; }
+  details > summary::-webkit-details-marker { display: none; }
+</style>
+</head>
+<body class="bg-ink text-slate-100 font-sans antialiased selection:bg-maia-500/40">
+
+<!-- ░░ NAV ░░ -->
+<header class="sticky top-0 z-40 border-b border-white/5 bg-ink/80 backdrop-blur-xl">
+  <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-3.5">
+    <a href="#top" class="flex items-center gap-2.5">
+      <span class="grid h-8 w-8 place-items-center rounded-lg bg-gradient-to-br from-maia-400 to-maia-700 font-black text-white shadow-glow">M</span>
+      <span class="text-[17px] font-extrabold tracking-tight">MAIA<span class="text-haze font-medium"> Digital</span></span>
+    </a>
+    <div class="hidden items-center gap-7 text-sm font-medium text-haze md:flex">
+      <a href="#product" class="transition hover:text-white">Product</a>
+      <a href="#agencies" class="transition hover:text-white">For Agencies</a>
+      <a href="#compare" class="transition hover:text-white">vs. LinkedIn</a>
+      <a href="#pricing" class="transition hover:text-white">Pricing</a>
+      <a href="#faq" class="transition hover:text-white">FAQ</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <a href="#wrapped" class="hidden text-sm font-semibold text-haze transition hover:text-white sm:block">Free LinkedIn Wrapped</a>
+      <a href="#start" class="rounded-lg bg-maia-500 px-4 py-2 text-sm font-semibold text-white shadow-glow transition hover:bg-maia-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky">Start free</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- ░░ HERO ░░ -->
+<section class="relative overflow-hidden">
+  <div class="hero-aura absolute inset-0 -z-10"></div>
+  <div class="dotgrid absolute inset-0 -z-10 opacity-60"></div>
+  <div class="mx-auto grid max-w-6xl items-center gap-12 px-5 pb-16 pt-16 md:grid-cols-[1.05fr_1fr] md:pb-24 md:pt-24">
+    <!-- copy -->
+    <div>
+      <span class="inline-flex items-center gap-2 rounded-full border border-stroke bg-panel/70 px-3 py-1 text-xs font-semibold text-sky">
+        <span class="h-1.5 w-1.5 rounded-full bg-mint"></span>
+        From content to intelligence
+      </span>
+      <h1 class="mt-5 text-[40px] font-extrabold leading-[1.05] tracking-tight sm:text-5xl lg:text-[58px]">
+        You earned the trust.<br /><span class="grad-text">Now see the numbers.</span>
+      </h1>
+      <p class="mt-5 max-w-xl text-[17px] leading-relaxed text-haze">
+        MAIA turns your LinkedIn presence into intelligence — company-page insights,
+        employee-advocacy tracking, and paid-ads recaps. Built by Israel's only
+        LinkedIn-Certified agency. <span class="font-semibold text-white">White-label ready.</span>
+      </p>
+      <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+        <a href="#start" class="group inline-flex items-center justify-center gap-2 rounded-xl bg-maia-500 px-6 py-3.5 text-[15px] font-semibold text-white shadow-glow transition hover:bg-maia-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky">
+          Start your free 14-day trial
+          <svg class="h-4 w-4 transition group-hover:translate-x-0.5" viewBox="0 0 16 16" fill="none"><path d="M3 8h9M8 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#wrapped" class="inline-flex items-center justify-center gap-2 rounded-xl border border-stroke bg-panel/60 px-6 py-3.5 text-[15px] font-semibold text-white transition hover:border-maia-400 hover:bg-panel2 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky">
+          <svg class="h-4 w-4 text-mint" viewBox="0 0 16 16" fill="none"><path d="M8 1.5l1.8 3.9 4.2.5-3.1 2.9.8 4.2L8 11l-3.7 2 .8-4.2L2 5.9l4.2-.5L8 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+          Run your free LinkedIn Wrapped
+        </a>
+      </div>
+      <p class="mt-3 text-xs text-haze/80">No credit card to start · Wrapped takes 60 seconds, no signup</p>
+    </div>
+
+    <!-- hero dashboard mock (pure CSS/SVG) -->
+    <div class="relative">
+      <div class="absolute -inset-4 -z-10 rounded-[28px] bg-maia-500/10 blur-2xl"></div>
+      <div class="overflow-hidden rounded-2xl border border-stroke bg-panel shadow-card">
+        <!-- window chrome -->
+        <div class="flex items-center gap-1.5 border-b border-white/5 bg-panel2/60 px-4 py-2.5">
+          <span class="h-2.5 w-2.5 rounded-full bg-rose-400/70"></span>
+          <span class="h-2.5 w-2.5 rounded-full bg-amber-300/70"></span>
+          <span class="h-2.5 w-2.5 rounded-full bg-emerald-400/70"></span>
+          <span class="ml-3 text-[11px] font-medium text-haze">maia.app · Page Insights</span>
+        </div>
+        <div class="space-y-4 p-5">
+          <!-- KPI row -->
+          <div class="grid grid-cols-3 gap-3">
+            <div class="rounded-xl border border-stroke bg-panel2/50 p-3">
+              <p class="text-[10px] uppercase tracking-wide text-haze">Impressions</p>
+              <p class="mt-1 text-xl font-extrabold text-white">1.24M</p>
+              <p class="text-[11px] font-semibold text-mint">▲ 38%</p>
+            </div>
+            <div class="rounded-xl border border-stroke bg-panel2/50 p-3">
+              <p class="text-[10px] uppercase tracking-wide text-haze">Engagement</p>
+              <p class="mt-1 text-xl font-extrabold text-white">6.1%</p>
+              <p class="text-[11px] font-semibold text-mint">▲ 1.4pt</p>
+            </div>
+            <div class="rounded-xl border border-stroke bg-panel2/50 p-3">
+              <p class="text-[10px] uppercase tracking-wide text-haze">New leads</p>
+              <p class="mt-1 text-xl font-extrabold text-white">312</p>
+              <p class="text-[11px] font-semibold text-mint">▲ 21%</p>
+            </div>
+          </div>
+          <!-- trend chart -->
+          <div class="rounded-xl border border-stroke bg-panel2/40 p-4">
+            <div class="mb-3 flex items-center justify-between">
+              <p class="text-xs font-semibold text-white">Reach · last 12 weeks</p>
+              <span class="rounded-md bg-maia-500/15 px-2 py-0.5 text-[10px] font-semibold text-sky">Organic + Paid</span>
+            </div>
+            <svg viewBox="0 0 320 96" class="h-24 w-full" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="fill" x1="0" x2="0" y1="0" y2="1">
+                  <stop offset="0%" stop-color="#1f6fff" stop-opacity=".45"/>
+                  <stop offset="100%" stop-color="#1f6fff" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <path d="M0,78 L26,70 L52,73 L78,58 L104,62 L130,48 L156,52 L182,38 L208,42 L234,28 L260,30 L286,16 L320,10 L320,96 L0,96 Z" fill="url(#fill)"/>
+              <path class="spark" d="M0,78 L26,70 L52,73 L78,58 L104,62 L130,48 L156,52 L182,38 L208,42 L234,28 L260,30 L286,16 L320,10" fill="none" stroke="#5ec8ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <!-- recommended action card -->
+          <div class="pulse flex items-start gap-3 rounded-xl border border-mint/40 bg-mint/10 p-3.5">
+            <span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-md bg-mint/20">
+              <svg class="h-3.5 w-3.5 text-mint" viewBox="0 0 16 16" fill="none"><path d="M8 1v9m0 0L5 7m3 3l3-3M3 13h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <p class="text-[11px] font-bold uppercase tracking-wide text-mint">Do this next</p>
+              <p class="text-[13px] leading-snug text-slate-100">Post Tue 09:00 — your audience is 2.3× more active. Re-run your top carousel format.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ SOCIAL PROOF STRIP ░░ -->
+<section class="border-y border-white/5 bg-panel/40">
+  <div class="mx-auto max-w-6xl px-5 py-6">
+    <div class="flex flex-col items-center gap-5 sm:flex-row sm:justify-between">
+      <p class="text-center text-[13px] font-medium text-haze sm:text-left">
+        The only <span class="font-semibold text-white">LinkedIn-Certified Marketing Expert</span> agency in Israel
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-x-8 gap-y-3">
+        <span class="text-xl font-extrabold tracking-tight text-slate-200/90">Wolt</span>
+        <span class="h-4 w-px bg-stroke"></span>
+        <span class="text-xl font-extrabold tracking-tight text-slate-200/90">Cibus</span>
+        <span class="h-4 w-px bg-stroke"></span>
+        <span class="text-[13px] font-medium text-haze">+ thousands of <span class="font-semibold text-sky">Wrapped</span> users</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ PRODUCT — 3 FEATURE BLOCKS ░░ -->
+<section id="product" class="mx-auto max-w-6xl px-5 py-20 md:py-28">
+  <div class="mx-auto max-w-2xl text-center">
+    <span class="text-xs font-bold uppercase tracking-[0.18em] text-sky">The product</span>
+    <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">Three tools we built running LinkedIn — now yours</h2>
+    <p class="mt-4 text-haze">Selling not posts, but the data that proves the posts worked.</p>
+  </div>
+
+  <div class="mt-14 space-y-6">
+
+    <!-- Block 1: Page Insights -->
+    <article class="grid items-center gap-8 rounded-2xl border border-stroke bg-panel p-6 shadow-card md:grid-cols-2 md:p-8">
+      <div>
+        <span class="inline-flex items-center gap-2 rounded-lg bg-maia-500/15 px-2.5 py-1 text-xs font-bold text-sky">
+          <svg class="h-4 w-4" viewBox="0 0 20 20" fill="none"><rect x="3" y="11" width="3" height="6" rx="1" fill="currentColor"/><rect x="8.5" y="7" width="3" height="10" rx="1" fill="currentColor"/><rect x="14" y="3" width="3" height="14" rx="1" fill="currentColor"/></svg>
+          Page Insights &amp; Recommendations
+        </span>
+        <h3 class="mt-4 text-2xl font-bold tracking-tight">See what your page is really doing.</h3>
+        <p class="mt-3 text-[15px] leading-relaxed text-haze">
+          Deep analytics on what's working, what's not — and, unlike LinkedIn,
+          <span class="font-semibold text-white">exactly what to do next.</span> Competitor benchmarking included.
+        </p>
+        <ul class="mt-5 space-y-2 text-sm text-slate-200">
+          <li class="flex items-center gap-2"><svg class="h-4 w-4 text-mint" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>90+ days of post history (LinkedIn caps at 90)</li>
+          <li class="flex items-center gap-2"><svg class="h-4 w-4 text-mint" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>A recommendation engine, not just a dashboard</li>
+        </ul>
+      </div>
+      <!-- mock: benchmark bars -->
+      <div class="rounded-xl border border-stroke bg-panel2/40 p-5">
+        <div class="mb-4 flex items-center justify-between">
+          <p class="text-xs font-semibold text-white">Engagement vs. your category</p>
+          <span class="rounded-md bg-mint/15 px-2 py-0.5 text-[10px] font-semibold text-mint">Top 12%</span>
+        </div>
+        <div class="flex h-36 items-end gap-3">
+          <div class="flex flex-1 flex-col items-center gap-2">
+            <div class="bar w-full rounded-t bg-gradient-to-t from-maia-700 to-maia-400" style="height:62%;animation-delay:.05s"></div>
+            <span class="text-[10px] text-haze">Jan</span>
+          </div>
+          <div class="flex flex-1 flex-col items-center gap-2">
+            <div class="bar w-full rounded-t bg-gradient-to-t from-maia-700 to-maia-400" style="height:48%;animation-delay:.12s"></div>
+            <span class="text-[10px] text-haze">Feb</span>
+          </div>
+          <div class="flex flex-1 flex-col items-center gap-2">
+            <div class="bar w-full rounded-t bg-gradient-to-t from-maia-700 to-maia-400" style="height:78%;animation-delay:.19s"></div>
+            <span class="text-[10px] text-haze">Mar</span>
+          </div>
+          <div class="flex flex-1 flex-col items-center gap-2">
+            <div class="bar w-full rounded-t bg-gradient-to-t from-mint/80 to-mint" style="height:96%;animation-delay:.26s"></div>
+            <span class="text-[10px] font-semibold text-mint">Apr</span>
+          </div>
+          <div class="flex flex-1 flex-col items-center gap-2">
+            <div class="bar w-full rounded-t bg-gradient-to-t from-maia-700 to-maia-400" style="height:70%;animation-delay:.33s"></div>
+            <span class="text-[10px] text-haze">May</span>
+          </div>
+          <div class="flex flex-1 flex-col items-center gap-2">
+            <div class="bar w-full rounded-t bg-gradient-to-t from-maia-700 to-maia-400" style="height:84%;animation-delay:.4s"></div>
+            <span class="text-[10px] text-haze">Jun</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Block 2: Advocacy -->
+    <article class="grid items-center gap-8 rounded-2xl border border-stroke bg-panel p-6 shadow-card md:grid-cols-2 md:p-8">
+      <!-- mock: advocacy leaderboard (order swapped on desktop) -->
+      <div class="rounded-xl border border-stroke bg-panel2/40 p-5 md:order-1">
+        <div class="mb-4 flex items-center justify-between">
+          <p class="text-xs font-semibold text-white">Advocacy leaderboard</p>
+          <span class="rounded-md bg-maia-500/15 px-2 py-0.5 text-[10px] font-semibold text-sky">This week</span>
+        </div>
+        <ul class="space-y-3">
+          <li class="flex items-center gap-3">
+            <span class="grid h-7 w-7 place-items-center rounded-full bg-mint/20 text-[11px] font-bold text-mint">1</span>
+            <div class="flex-1">
+              <div class="flex items-center justify-between text-[12px]"><span class="font-semibold text-white">D. Levi</span><span class="text-haze">142K reach</span></div>
+              <div class="mt-1 h-1.5 rounded-full bg-stroke"><div class="bar h-full rounded-full bg-mint" style="height:100%;width:100%"></div></div>
+            </div>
+          </li>
+          <li class="flex items-center gap-3">
+            <span class="grid h-7 w-7 place-items-center rounded-full bg-maia-500/20 text-[11px] font-bold text-sky">2</span>
+            <div class="flex-1">
+              <div class="flex items-center justify-between text-[12px]"><span class="font-semibold text-white">R. Adler</span><span class="text-haze">98K reach</span></div>
+              <div class="mt-1 h-1.5 rounded-full bg-stroke"><div class="bar h-full rounded-full bg-maia-400" style="height:100%;width:69%;animation-delay:.1s"></div></div>
+            </div>
+          </li>
+          <li class="flex items-center gap-3">
+            <span class="grid h-7 w-7 place-items-center rounded-full bg-maia-500/20 text-[11px] font-bold text-sky">3</span>
+            <div class="flex-1">
+              <div class="flex items-center justify-between text-[12px]"><span class="font-semibold text-white">T. Cohen</span><span class="text-haze">61K reach</span></div>
+              <div class="mt-1 h-1.5 rounded-full bg-stroke"><div class="bar h-full rounded-full bg-maia-400" style="height:100%;width:43%;animation-delay:.2s"></div></div>
+            </div>
+          </li>
+        </ul>
+        <div class="mt-4 flex items-center justify-between rounded-lg bg-mint/10 px-3 py-2">
+          <span class="text-[11px] font-semibold text-mint">Team amplification</span>
+          <span class="text-sm font-extrabold text-white">8× <span class="text-[11px] font-medium text-haze">vs. page alone</span></span>
+        </div>
+      </div>
+      <div class="md:order-2">
+        <span class="inline-flex items-center gap-2 rounded-lg bg-maia-500/15 px-2.5 py-1 text-xs font-bold text-sky">
+          <svg class="h-4 w-4" viewBox="0 0 20 20" fill="none"><circle cx="7" cy="6" r="2.4" stroke="currentColor" stroke-width="1.4"/><circle cx="14" cy="8" r="2" stroke="currentColor" stroke-width="1.4"/><path d="M3 16c0-2.2 1.8-4 4-4s4 1.8 4 4M12 15c.2-1.7 1.5-3 3.2-3 1.5 0 2.8 1 3.1 2.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          Employee Advocacy Tracking
+        </span>
+        <h3 class="mt-4 text-2xl font-bold tracking-tight">Turn your team into your reach.</h3>
+        <p class="mt-3 text-[15px] leading-relaxed text-haze">
+          Measure how employees amplify your content — reach, engagement, leaderboards.
+          Advocacy posts earn <span class="font-semibold text-white">8× the engagement</span> of brand pages;
+          now you can prove it.
+        </p>
+        <ul class="mt-5 space-y-2 text-sm text-slate-200">
+          <li class="flex items-center gap-2"><svg class="h-4 w-4 text-mint" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Per-employee reach &amp; reshare tracking</li>
+          <li class="flex items-center gap-2"><svg class="h-4 w-4 text-mint" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Leaderboards that drive participation</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Block 3: Paid Ads Recap -->
+    <article class="grid items-center gap-8 rounded-2xl border border-stroke bg-panel p-6 shadow-card md:grid-cols-2 md:p-8">
+      <div>
+        <span class="inline-flex items-center gap-2 rounded-lg bg-maia-500/15 px-2.5 py-1 text-xs font-bold text-sky">
+          <svg class="h-4 w-4" viewBox="0 0 20 20" fill="none"><path d="M4 4h12v9H4z" stroke="currentColor" stroke-width="1.4"/><path d="M7 10l2.2-2.4L11.5 9 14 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 16h6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          Paid Ads Recap
+        </span>
+        <h3 class="mt-4 text-2xl font-bold tracking-tight">Reports your clients actually read.</h3>
+        <p class="mt-3 text-[15px] leading-relaxed text-haze">
+          Automated, narrative summaries of your LinkedIn ad campaigns — readable, shareable,
+          and <span class="font-semibold text-white">white-label.</span> Stop sending screenshots.
+        </p>
+        <ul class="mt-5 space-y-2 text-sm text-slate-200">
+          <li class="flex items-center gap-2"><svg class="h-4 w-4 text-mint" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Plain-English campaign narratives, auto-generated</li>
+          <li class="flex items-center gap-2"><svg class="h-4 w-4 text-mint" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Export as branded PDF — your logo, not LinkedIn's</li>
+        </ul>
+      </div>
+      <!-- mock: report card -->
+      <div class="rounded-xl border border-stroke bg-panel2/40 p-5">
+        <div class="mb-3 flex items-center justify-between">
+          <div class="flex items-center gap-2">
+            <span class="grid h-6 w-6 place-items-center rounded bg-gradient-to-br from-maia-400 to-maia-700 text-[10px] font-black text-white">M</span>
+            <p class="text-xs font-semibold text-white">Q1 Campaign Recap</p>
+          </div>
+          <span class="rounded-md bg-stroke/60 px-2 py-0.5 text-[10px] font-medium text-haze">PDF</span>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div class="rounded-lg bg-panel/60 p-3"><p class="text-[10px] uppercase text-haze">Spend</p><p class="text-base font-extrabold text-white">$8,400</p></div>
+          <div class="rounded-lg bg-panel/60 p-3"><p class="text-[10px] uppercase text-haze">CPL</p><p class="text-base font-extrabold text-white">$41 <span class="text-[10px] font-semibold text-mint">▼</span></p></div>
+          <div class="rounded-lg bg-panel/60 p-3"><p class="text-[10px] uppercase text-haze">Leads</p><p class="text-base font-extrabold text-white">205</p></div>
+          <div class="rounded-lg bg-panel/60 p-3"><p class="text-[10px] uppercase text-haze">CTR</p><p class="text-base font-extrabold text-white">0.71%</p></div>
+        </div>
+        <div class="mt-3 rounded-lg border border-stroke bg-panel/50 p-3">
+          <p class="text-[11px] leading-snug text-slate-300"><span class="font-semibold text-sky">Summary —</span> CPL fell 14% as the carousel creative outperformed single-image 2.6×. Recommend shifting 30% budget to lookalike audiences next quarter.</p>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ░░ WHITE-LABEL FOR AGENCIES (beachhead) ░░ -->
+<section id="agencies" class="relative overflow-hidden border-y border-white/5 bg-panel/30">
+  <div class="hero-aura absolute inset-0 -z-10 opacity-60"></div>
+  <div class="mx-auto grid max-w-6xl items-center gap-12 px-5 py-20 md:grid-cols-2 md:py-28">
+    <div>
+      <span class="text-xs font-bold uppercase tracking-[0.18em] text-mint">Built for agencies</span>
+      <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">Your logo. Your report. Your client.</h2>
+      <p class="mt-4 text-[16px] leading-relaxed text-haze">
+        Stop exporting screenshots from ten client logins. MAIA pulls every client's LinkedIn page
+        and ad data into one branded, client-ready report — automatically.
+      </p>
+      <p class="mt-4 text-[16px] leading-relaxed text-white font-medium">
+        We're the arms dealer, not the competitor: <span class="text-sky">we power the report — you keep the client and the relationship.</span>
+      </p>
+      <div class="mt-7 grid gap-3 sm:grid-cols-3">
+        <div class="rounded-xl border border-stroke bg-panel p-4">
+          <p class="text-2xl font-extrabold text-white">10→1</p>
+          <p class="mt-1 text-xs text-haze">logins to one dashboard</p>
+        </div>
+        <div class="rounded-xl border border-stroke bg-panel p-4">
+          <p class="text-2xl font-extrabold text-white">100%</p>
+          <p class="mt-1 text-xs text-haze">white-label, your branding</p>
+        </div>
+        <div class="rounded-xl border border-stroke bg-panel p-4">
+          <p class="text-2xl font-extrabold text-white">Certified</p>
+          <p class="mt-1 text-xs text-haze">LinkedIn-compliant data</p>
+        </div>
+      </div>
+      <a href="#start" class="mt-8 inline-flex items-center gap-2 rounded-xl bg-maia-500 px-6 py-3.5 text-[15px] font-semibold text-white shadow-glow transition hover:bg-maia-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky">
+        Start your agency trial
+        <svg class="h-4 w-4" viewBox="0 0 16 16" fill="none"><path d="M3 8h9M8 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+    <!-- before/after mock -->
+    <div class="grid gap-4">
+      <div class="rounded-2xl border border-stroke/70 bg-panel2/30 p-5">
+        <p class="mb-3 text-[11px] font-semibold uppercase tracking-wide text-haze/70">Before · 10 screenshots in a slide</p>
+        <div class="grid grid-cols-3 gap-2 opacity-50">
+          <div class="aspect-[4/3] rounded bg-stroke/70"></div>
+          <div class="aspect-[4/3] rounded bg-stroke/70"></div>
+          <div class="aspect-[4/3] rounded bg-stroke/70"></div>
+          <div class="aspect-[4/3] rounded bg-stroke/70"></div>
+          <div class="aspect-[4/3] rounded bg-stroke/70"></div>
+          <div class="aspect-[4/3] rounded bg-stroke/70"></div>
+        </div>
+      </div>
+      <div class="relative rounded-2xl border border-mint/40 bg-panel p-5 shadow-card">
+        <span class="absolute -top-3 left-5 rounded-full bg-mint px-2.5 py-0.5 text-[10px] font-bold text-ink">After · one branded report</span>
+        <div class="mt-1 flex items-center justify-between border-b border-stroke pb-3">
+          <div class="flex items-center gap-2">
+            <span class="grid h-7 w-7 place-items-center rounded-lg bg-gradient-to-br from-sky to-maia-600 text-[11px] font-black text-white">A</span>
+            <span class="text-sm font-bold text-white">Adler &amp; Co · Q1 LinkedIn Report</span>
+          </div>
+          <span class="text-[10px] font-medium text-haze">your logo ↑</span>
+        </div>
+        <div class="mt-4 grid grid-cols-3 gap-3 text-center">
+          <div><p class="text-lg font-extrabold text-white">+38%</p><p class="text-[10px] text-haze">reach</p></div>
+          <div><p class="text-lg font-extrabold text-white">6.1%</p><p class="text-[10px] text-haze">engagement</p></div>
+          <div><p class="text-lg font-extrabold text-white">$41</p><p class="text-[10px] text-haze">CPL</p></div>
+        </div>
+        <svg viewBox="0 0 300 60" class="mt-4 h-14 w-full" preserveAspectRatio="none">
+          <path d="M0,50 L40,44 L80,46 L120,32 L160,36 L200,22 L240,26 L300,8" fill="none" stroke="#39e0a8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ COMPARE vs LinkedIn native ░░ -->
+<section id="compare" class="mx-auto max-w-6xl px-5 py-20 md:py-28">
+  <div class="mx-auto max-w-2xl text-center">
+    <span class="text-xs font-bold uppercase tracking-[0.18em] text-sky">What you're missing</span>
+    <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">LinkedIn shows you what happened. MAIA tells you what to do.</h2>
+    <p class="mt-4 text-haze">Native analytics is free — and that's exactly the problem.</p>
+  </div>
+
+  <div class="mx-auto mt-12 max-w-3xl overflow-hidden rounded-2xl border border-stroke bg-panel shadow-card">
+    <div class="grid grid-cols-[1.4fr_1fr_1fr] border-b border-stroke bg-panel2/40 text-sm font-semibold">
+      <div class="px-4 py-4 text-haze sm:px-6">Capability</div>
+      <div class="px-3 py-4 text-center text-haze sm:px-4">LinkedIn native</div>
+      <div class="flex items-center justify-center gap-1.5 bg-maia-500/10 px-3 py-4 text-center text-white sm:px-4">
+        <span class="grid h-5 w-5 place-items-center rounded bg-gradient-to-br from-maia-400 to-maia-700 text-[9px] font-black">M</span>MAIA
+      </div>
+    </div>
+    <!-- rows -->
+    <div class="divide-y divide-stroke text-sm">
+      <div class="grid grid-cols-[1.4fr_1fr_1fr] items-center">
+        <div class="px-4 py-4 font-medium text-slate-100 sm:px-6">Cross-account dashboard</div>
+        <div class="px-3 py-4 text-center sm:px-4"><span class="text-rose-400/80">—</span></div>
+        <div class="bg-maia-500/5 px-3 py-4 text-center sm:px-4"><svg class="mx-auto h-5 w-5 text-mint" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      </div>
+      <div class="grid grid-cols-[1.4fr_1fr_1fr] items-center">
+        <div class="px-4 py-4 font-medium text-slate-100 sm:px-6">White-label export</div>
+        <div class="px-3 py-4 text-center sm:px-4"><span class="text-rose-400/80">—</span></div>
+        <div class="bg-maia-500/5 px-3 py-4 text-center sm:px-4"><svg class="mx-auto h-5 w-5 text-mint" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      </div>
+      <div class="grid grid-cols-[1.4fr_1fr_1fr] items-center">
+        <div class="px-4 py-4 font-medium text-slate-100 sm:px-6">Post history beyond 90 days</div>
+        <div class="px-3 py-4 text-center sm:px-4"><span class="text-rose-400/80">—</span></div>
+        <div class="bg-maia-500/5 px-3 py-4 text-center sm:px-4"><svg class="mx-auto h-5 w-5 text-mint" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      </div>
+      <div class="grid grid-cols-[1.4fr_1fr_1fr] items-center">
+        <div class="px-4 py-4 font-medium text-slate-100 sm:px-6">Employee-advocacy depth</div>
+        <div class="px-3 py-4 text-center text-[12px] text-haze sm:px-4">surface only</div>
+        <div class="bg-maia-500/5 px-3 py-4 text-center sm:px-4"><svg class="mx-auto h-5 w-5 text-mint" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      </div>
+      <div class="grid grid-cols-[1.4fr_1fr_1fr] items-center">
+        <div class="px-4 py-4 font-semibold text-white sm:px-6">"What to do next" engine</div>
+        <div class="px-3 py-4 text-center sm:px-4"><span class="text-rose-400/80">—</span></div>
+        <div class="bg-maia-500/5 px-3 py-4 text-center sm:px-4"><svg class="mx-auto h-5 w-5 text-mint" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      </div>
+    </div>
+  </div>
+  <p class="mx-auto mt-5 max-w-3xl text-center text-xs text-haze">Analytics-only and LinkedIn-Certified — no risky browser-extension automation that gets tools banned.</p>
+</section>
+
+<!-- ░░ PRICING ░░ -->
+<section id="pricing" class="border-t border-white/5 bg-panel/30">
+  <div class="mx-auto max-w-6xl px-5 py-20 md:py-28">
+    <div class="mx-auto max-w-2xl text-center">
+      <span class="text-xs font-bold uppercase tracking-[0.18em] text-sky">Pricing</span>
+      <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">Start free. Upgrade when it pays for itself.</h2>
+      <p class="mt-4 text-haze">14-day trial, no credit card. White-label unlocks on Agency.</p>
+    </div>
+
+    <div class="mt-14 grid items-start gap-6 lg:grid-cols-3">
+      <!-- Starter -->
+      <div class="rounded-2xl border border-stroke bg-panel p-7 shadow-card">
+        <h3 class="text-lg font-bold text-white">Starter</h3>
+        <p class="mt-1 text-sm text-haze">For solo marketers &amp; founders.</p>
+        <p class="mt-5"><span class="text-4xl font-extrabold text-white">$49</span><span class="text-sm text-haze">/mo</span></p>
+        <a href="#start" class="mt-6 block rounded-lg border border-stroke bg-panel2 py-2.5 text-center text-sm font-semibold text-white transition hover:border-maia-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky">Start free trial</a>
+        <ul class="mt-6 space-y-3 text-sm text-slate-200">
+          <li class="flex gap-2.5"><svg class="mt-0.5 h-4 w-4 shrink-0 text-mint" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>1 LinkedIn page</li>
+          <li class="flex gap-2.5"><svg class="mt-0.5 h-4 w-4 shrink-0 text-mint" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Page insights &amp; recommendations</li>
+          <li class="flex gap-2.5"><svg class="mt-0.5 h-4 w-4 shrink-0 text-mint" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Unlimited LinkedIn Wrapped</li>
+        </ul>
+      </div>
+
+      <!-- Agency (featured) -->
+      <div class="relative rounded-2xl border-2 border-maia-500 bg-panel p-7 shadow-glow lg:-mt-3 lg:pb-9">
+        <span class="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-maia-500 px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-white">Most popular</span>
+        <h3 class="text-lg font-bold text-white">Agency</h3>
+        <p class="mt-1 text-sm text-haze">White-label reporting for client work.</p>
+        <p class="mt-5"><span class="text-4xl font-extrabold text-white">$149</span><span class="text-sm text-haze">/mo</span></p>
+        <a href="#start" class="mt-6 block rounded-lg bg-maia-500 py-2.5 text-center text-sm font-semibold text-white shadow-glow transition hover:bg-maia-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky">Start free trial</a>
+        <ul class="mt-6 space-y-3 text-sm text-slate-200">
+          <li class="flex gap-2.5"><svg class="mt-0.5 h-4 w-4 shrink-0 text-mint" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Up to 15 client pages</li>
+          <li class="flex gap-2.5"><svg class="mt-0.5 h-4 w-4 shrink-0 text-mint" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="font-semibold text-white">White-label PDF export — your logo</span></li>
+          <li class="flex gap-2.5"><svg class="mt-0.5 h-4 w-4 shrink-0 text-mint" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Advocacy tracking + paid-ads recap</li>
+          <li class="flex gap-2.5"><svg class="mt-0.5 h-4 w-4 shrink-0 text-mint" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Competitor benchmarking</li>
+        </ul>
+      </div>
+
+      <!-- Scale -->
+      <div class="rounded-2xl border border-stroke bg-panel p-7 shadow-card">
+        <h3 class="text-lg font-bold text-white">Scale</h3>
+        <p class="mt-1 text-sm text-haze">For larger agencies &amp; in-house teams.</p>
+        <p class="mt-5"><span class="text-4xl font-extrabold text-white">$349</span><span class="text-sm text-haze">/mo</span></p>
+        <a href="#start" class="mt-6 block rounded-lg border border-stroke bg-panel2 py-2.5 text-center text-sm font-semibold text-white transition hover:border-maia-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky">Talk to us</a>
+        <ul class="mt-6 space-y-3 text-sm text-slate-200">
+          <li class="flex gap-2.5"><svg class="mt-0.5 h-4 w-4 shrink-0 text-mint" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Unlimited pages &amp; seats</li>
+          <li class="flex gap-2.5"><svg class="mt-0.5 h-4 w-4 shrink-0 text-mint" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>API access &amp; scheduled reports</li>
+          <li class="flex gap-2.5"><svg class="mt-0.5 h-4 w-4 shrink-0 text-mint" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Priority support &amp; onboarding</li>
+        </ul>
+      </div>
+    </div>
+    <p class="mt-8 text-center text-xs text-haze">Undercuts DSMN8 ($850+/mo) and AgencyAnalytics ($179/mo). Cancel anytime.</p>
+  </div>
+</section>
+
+<!-- ░░ FOUNDER SOCIAL PROOF ░░ -->
+<section class="mx-auto max-w-4xl px-5 py-20 md:py-24">
+  <figure class="flex flex-col items-center gap-6 text-center">
+    <!-- founder avatar (CSS, stands in for the human element) -->
+    <div class="relative">
+      <div class="grid h-20 w-20 place-items-center rounded-full bg-gradient-to-br from-maia-400 via-maia-600 to-maia-700 text-2xl font-black text-white shadow-glow">M</div>
+      <span class="absolute -bottom-1 -right-1 grid h-7 w-7 place-items-center rounded-full border-2 border-ink bg-mint text-ink">
+        <svg class="h-3.5 w-3.5" viewBox="0 0 16 16" fill="none"><path d="M3 8.5l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+    </div>
+    <blockquote class="max-w-2xl text-balance text-2xl font-semibold leading-snug tracking-tight text-white sm:text-3xl">
+      "We built these tools to run LinkedIn for <span class="text-sky">Wolt</span> and <span class="text-sky">Cibus</span>. Now they're yours."
+    </blockquote>
+    <figcaption class="text-sm text-haze">MAIA Digital — Israel's only LinkedIn-Certified Marketing Expert agency · est. 2019</figcaption>
+  </figure>
+</section>
+
+<!-- ░░ FREE WRAPPED HOOK ░░ -->
+<section id="wrapped" class="border-y border-white/5 bg-panel/30">
+  <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 py-20 md:grid-cols-2 md:py-24">
+    <div>
+      <span class="inline-flex items-center gap-2 rounded-full border border-mint/40 bg-mint/10 px-3 py-1 text-xs font-bold text-mint">
+        Free · 60 seconds · no signup
+      </span>
+      <h2 class="mt-4 text-3xl font-extrabold tracking-tight sm:text-4xl">Your LinkedIn year, Wrapped.</h2>
+      <p class="mt-4 text-[16px] leading-relaxed text-haze">
+        Top post. Best day to post. Who amplified you most. Generate your free LinkedIn Wrapped,
+        screenshot the card, and tag the teammate who carried your reach. It's the fastest way to
+        meet MAIA — no trial required.
+      </p>
+      <a href="#wrapped" class="mt-7 inline-flex items-center gap-2 rounded-xl border border-stroke bg-panel px-6 py-3.5 text-[15px] font-semibold text-white transition hover:border-mint hover:bg-panel2 focus:outline-none focus-visible:ring-2 focus-visible:ring-mint">
+        <svg class="h-4 w-4 text-mint" viewBox="0 0 16 16" fill="none"><path d="M8 1.5l1.8 3.9 4.2.5-3.1 2.9.8 4.2L8 11l-3.7 2 .8-4.2L2 5.9l4.2-.5L8 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+        Run your free LinkedIn Wrapped
+      </a>
+    </div>
+    <!-- wrapped card mock (the one place a tasteful gradient is on-brand) -->
+    <div class="mx-auto w-full max-w-xs">
+      <div class="aspect-[9/12] rounded-3xl border border-white/10 bg-gradient-to-br from-maia-600 via-maia-500 to-mint p-6 shadow-glow">
+        <div class="flex items-center justify-between text-white/90">
+          <span class="text-xs font-bold tracking-wide">LinkedIn Wrapped '26</span>
+          <span class="grid h-6 w-6 place-items-center rounded-md bg-white/20 text-[10px] font-black">M</span>
+        </div>
+        <div class="mt-10">
+          <p class="text-xs font-semibold uppercase tracking-wide text-white/80">Your posts reached</p>
+          <p class="mt-1 text-6xl font-black tracking-tight text-white">1.2M</p>
+          <p class="text-sm font-medium text-white/90">people this year</p>
+        </div>
+        <div class="mt-8 space-y-2.5 text-sm text-white">
+          <div class="flex items-center justify-between rounded-lg bg-white/15 px-3 py-2"><span class="text-white/80">Best day</span><span class="font-bold">Tuesday 09:00</span></div>
+          <div class="flex items-center justify-between rounded-lg bg-white/15 px-3 py-2"><span class="text-white/80">Top amplifier</span><span class="font-bold">D. Levi</span></div>
+        </div>
+        <button class="mt-8 flex w-full items-center justify-center gap-2 rounded-xl bg-white py-2.5 text-sm font-bold text-maia-700 transition hover:bg-white/90">
+          <svg class="h-4 w-4" viewBox="0 0 16 16" fill="none"><path d="M8 11V2m0 0L5 5m3-3l3 3M3 14h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Share your card
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ FAQ ░░ -->
+<section id="faq" class="mx-auto max-w-3xl px-5 py-20 md:py-28">
+  <div class="text-center">
+    <span class="text-xs font-bold uppercase tracking-[0.18em] text-sky">FAQ</span>
+    <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">Questions, answered straight.</h2>
+  </div>
+  <div class="mt-10 space-y-3">
+    <details class="group rounded-xl border border-stroke bg-panel p-5 transition hover:border-maia-400/60" open>
+      <summary class="flex cursor-pointer items-center justify-between gap-4 text-[16px] font-semibold text-white">
+        How is this different from LinkedIn's free analytics?
+        <svg class="faq-plus h-5 w-5 shrink-0 text-sky" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </summary>
+      <p class="mt-3 text-[15px] leading-relaxed text-haze">
+        LinkedIn caps post history at 90 days, offers no cross-account dashboard, no white-label export,
+        and never tells you <em class="not-italic font-medium text-white">what to do next</em>. MAIA does all four.
+      </p>
+    </details>
+    <details class="group rounded-xl border border-stroke bg-panel p-5 transition hover:border-maia-400/60">
+      <summary class="flex cursor-pointer items-center justify-between gap-4 text-[16px] font-semibold text-white">
+        Is it safe and compliant?
+        <svg class="faq-plus h-5 w-5 shrink-0 text-sky" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </summary>
+      <p class="mt-3 text-[15px] leading-relaxed text-haze">
+        Yes. MAIA is the only LinkedIn-Certified Marketing Expert agency in Israel and uses admin-accessible
+        data — no risky browser-extension automation that gets tools banned.
+      </p>
+    </details>
+    <details class="group rounded-xl border border-stroke bg-panel p-5 transition hover:border-maia-400/60">
+      <summary class="flex cursor-pointer items-center justify-between gap-4 text-[16px] font-semibold text-white">
+        Can agencies put their own logo on the reports?
+        <svg class="faq-plus h-5 w-5 shrink-0 text-sky" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </summary>
+      <p class="mt-3 text-[15px] leading-relaxed text-haze">
+        Yes — white-label is the point. We power the report; you keep the client.
+      </p>
+    </details>
+  </div>
+</section>
+
+<!-- ░░ FINAL CTA BAND ░░ -->
+<section id="start" class="relative overflow-hidden border-t border-white/5">
+  <div class="hero-aura absolute inset-0 -z-10"></div>
+  <div class="dotgrid absolute inset-0 -z-10 opacity-50"></div>
+  <div class="mx-auto max-w-3xl px-5 py-20 text-center md:py-28">
+    <h2 class="text-4xl font-extrabold tracking-tight sm:text-5xl">Trust, <span class="grad-text">Measured.</span></h2>
+    <p class="mx-auto mt-4 max-w-xl text-[17px] text-haze">You earned the trust. Now see the numbers. Start free in under two minutes — no credit card.</p>
+    <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+      <a href="#start" class="inline-flex items-center justify-center gap-2 rounded-xl bg-maia-500 px-7 py-4 text-[15px] font-semibold text-white shadow-glow transition hover:bg-maia-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky">Start your free 14-day trial</a>
+      <a href="#wrapped" class="inline-flex items-center justify-center gap-2 rounded-xl border border-stroke bg-panel/60 px-7 py-4 text-[15px] font-semibold text-white transition hover:border-mint hover:bg-panel2 focus:outline-none focus-visible:ring-2 focus-visible:ring-mint">Run your Wrapped</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ░░ FOOTER + EMAIL CAPTURE ░░ -->
+<footer class="border-t border-white/5 bg-panel/40">
+  <div class="mx-auto max-w-6xl px-5 py-14">
+    <div class="grid gap-10 md:grid-cols-[1.2fr_1fr]">
+      <div>
+        <div class="flex items-center gap-2.5">
+          <span class="grid h-8 w-8 place-items-center rounded-lg bg-gradient-to-br from-maia-400 to-maia-700 font-black text-white">M</span>
+          <span class="text-[17px] font-extrabold tracking-tight">MAIA<span class="text-haze font-medium"> Digital</span></span>
+        </div>
+        <p class="mt-4 max-w-sm text-sm leading-relaxed text-haze">
+          We Do LinkedIn. The intelligence layer for B2B teams and agencies — from content to intelligence.
+          T2B: when people trust you on LinkedIn, they do business with you in real life.
+        </p>
+        <p class="mt-4 text-xs text-haze/70">Est. 2019 · LinkedIn-Certified Marketing Expert · Tel Aviv</p>
+      </div>
+      <div>
+        <p class="text-sm font-semibold text-white">Get your free LinkedIn Wrapped + product updates</p>
+        <form action="#" method="post" class="mt-4 flex flex-col gap-3 sm:flex-row">
+          <label for="email" class="sr-only">Work email</label>
+          <input id="email" name="email" type="email" required placeholder="you@company.com"
+            class="w-full rounded-lg border border-stroke bg-panel px-4 py-3 text-sm text-white placeholder-haze/60 transition focus:border-maia-400 focus:outline-none focus:ring-2 focus:ring-maia-500/40" />
+          <button type="submit"
+            class="shrink-0 rounded-lg bg-maia-500 px-5 py-3 text-sm font-semibold text-white shadow-glow transition hover:bg-maia-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky">
+            Get it free
+          </button>
+        </form>
+        <p class="mt-2.5 text-xs text-haze/70">No spam. Unsubscribe anytime. No credit card to start a trial.</p>
+        <nav class="mt-7 flex flex-wrap gap-x-6 gap-y-2 text-sm text-haze">
+          <a href="#product" class="transition hover:text-white">Product</a>
+          <a href="#agencies" class="transition hover:text-white">For Agencies</a>
+          <a href="#pricing" class="transition hover:text-white">Pricing</a>
+          <a href="#faq" class="transition hover:text-white">FAQ</a>
+        </nav>
+      </div>
+    </div>
+    <div class="mt-12 flex flex-col items-center justify-between gap-3 border-t border-stroke pt-6 text-xs text-haze/70 sm:flex-row">
+      <p>© 2026 MAIA Digital. All rights reserved.</p>
+      <p>Trust, Measured. · You earned the trust. Now see the numbers.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ░░ STICKY MOBILE CTA ░░ -->
+<div class="fixed inset-x-0 bottom-0 z-50 border-t border-white/10 bg-ink/90 px-4 py-3 backdrop-blur-xl md:hidden">
+  <div class="flex gap-2.5">
+    <a href="#start" class="flex-1 rounded-xl bg-maia-500 py-3 text-center text-sm font-semibold text-white shadow-glow transition active:scale-[.98]">Start free trial</a>
+    <a href="#wrapped" class="flex-1 rounded-xl border border-stroke bg-panel py-3 text-center text-sm font-semibold text-white transition active:scale-[.98]">Free Wrapped</a>
+  </div>
+</div>
+<!-- spacer so sticky bar never covers footer on mobile -->
+<div class="h-20 md:hidden"></div>
+
+</body>
+</html>
